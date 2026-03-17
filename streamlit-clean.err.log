@@ -1,0 +1,23 @@
+C:\Users\Surap\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\openai\_compat.py:48: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  from pydantic.v1.typing import (
+Task exception was never retrieved
+future: <Task finished name='Task-233' coro=<WebSocketProtocol13.write_message.<locals>.wrapper() done, defined at C:\Users\Surap\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tornado\websocket.py:1111> exception=WebSocketClosedError()>
+Traceback (most recent call last):
+  File "C:\Users\Surap\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\streamlit\web\bootstrap.py", line 348, in run
+    if asyncio.get_running_loop().is_running():
+       ~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: no running event loop
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Surap\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tornado\websocket.py", line 1113, in wrapper
+    await fut
+tornado.iostream.StreamClosedError: Stream is closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Surap\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tornado\websocket.py", line 1115, in wrapper
+    raise WebSocketClosedError()
+tornado.websocket.WebSocketClosedError
